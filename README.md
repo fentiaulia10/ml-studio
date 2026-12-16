@@ -79,8 +79,9 @@ streamlit run app.py
 
 | Nama | NIM | Tugas |
 |---|---|---|
-| Nama Anggota 1 | … | Integrasi, Home, tampilan, deployment, README |
-| Nama Anggota 2 | … | Upload Data & preprocessing (`views/upload.py`, `utils/data.py`, `utils/preprocessing.py`) |
-| Nama Anggota 3 | … | Supervised Learning (`views/supervised.py`, `utils/supervised.py`) |
-| Nama Anggota 4 | … | Unsupervised Learning (`views/clustering.py`, `utils/clustering.py`) |
-| Nama Anggota 5 | … | Results, testing, dataset (`views/results.py`, `data/`) |
+| Erlinda Anggi Nadia | 24031030008 | Upload Data & preprocessing (`views/upload.py`, `utils/data.py`, `utils/preprocessing.py`) |
+| Fenti Auliasari | 24031030019 | Integrasi, Home, Tampilan, Deployment, README |
+| Venusee Divaluna Rehanawisti | 24031030025 | Results, testing, dataset (`views/results.py`, `data/`) |
+| Chealsea Mumtama Azzahra | 24031030033 | Supervised Learning (`views/supervised.py`, `utils/supervised.py`) |
+| Nasywa Nazala Maysan | 24031030047 | Unsupervised Learning (`views/clustering.py`, `utils/clustering.py`) |
+
