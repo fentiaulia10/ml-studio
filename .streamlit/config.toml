@@ -1,0 +1,41 @@
+[server]
+# Batas ukuran upload sesuai ketentuan tugas (MB)
+maxUploadSize = 5
+
+[client]
+# Sembunyikan menu developer di pojok kanan atas agar tampilan lebih bersih
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+
+# ---- Warna: ungu sebagai warna utama, latar abu-abu kebiruan muda ----
+primaryColor = "#6C4DF6"
+backgroundColor = "#F4F5FA"
+secondaryBackgroundColor = "#F1EFFC"
+textColor = "#2B2F42"
+borderColor = "#E6E3F5"
+linkColor = "#6C4DF6"
+dataframeHeaderBackgroundColor = "#F6F5FD"
+
+# ---- Tipografi ----
+font = "Nunito:https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+baseFontSize = 15
+headingFontSizes = ["1.9rem", "1.3rem", "1.1rem", "1rem"]
+headingFontWeights = [800, 700, 700, 700]
+
+# ---- Bentuk ----
+baseRadius = "0.9rem"
+buttonRadius = "2rem"
+showWidgetBorder = true
+
+# ---- Warna grafik ----
+chartCategoricalColors = ["#7B5CF6", "#3B82F6", "#F43F5E", "#FB923C", "#14B8A6", "#EC4899", "#FACC15", "#64748B"]
+chartSequentialColors = ["#F3F0FF", "#E4DDFE", "#CFC2FD", "#B5A2FB", "#9A80F9", "#7B5CF6", "#6A45EE", "#5A35D6", "#4A2BB3", "#3B2290"]
+
+[theme.sidebar]
+backgroundColor = "#6A4CF5"
+secondaryBackgroundColor = "#7D63F7"
+textColor = "#FFFFFF"
+borderColor = "#8A74F8"
+primaryColor = "#FFFFFF"

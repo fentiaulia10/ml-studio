@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="48" viewBox="0 0 200 48">
+  <rect x="2" y="4" width="40" height="40" rx="12" fill="#FFFFFF"/>
+  <rect x="11" y="26" width="5" height="10" rx="2.5" fill="#7B5CF6"/>
+  <rect x="19.5" y="18" width="5" height="18" rx="2.5" fill="#7B5CF6"/>
+  <rect x="28" y="12" width="5" height="24" rx="2.5" fill="#F05A6A"/>
+  <text x="54" y="32" font-family="Nunito, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">ML Studio</text>
+</svg>
