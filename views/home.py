@@ -60,8 +60,8 @@ with st.container(key="hero"):
     st.markdown(
         "<div class='hero-eyebrow'>Machine Learning Model Deployment</div>"
         "<div class='hero-title'>ML Studio</div>"
-        "<div class='hero-sub'>Prediksi regresi dengan Supervised dan Unsupervised Learning. "
-        "Unggah dataset CSV, pilih algoritma, "
+        "<div class='hero-sub'>Prediksi regresi dengan Supervised Learning dan pengelompokan "
+        "data dengan Unsupervised Learning. Unggah dataset CSV, pilih algoritma, "
         "dan lihat hasilnya secara interaktif.</div>",
         unsafe_allow_html=True,
     )
