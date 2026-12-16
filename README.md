@@ -2,7 +2,7 @@
 
 Aplikasi web untuk analisis **Supervised Learning** (regresi) dan **Unsupervised Learning** (clustering) tanpa menulis kode. Pengguna cukup mengunggah dataset CSV, melakukan preprocessing, memilih variabel dan algoritma, mengatur parameter, lalu melihat hasil analisis secara interaktif.
 
-🔗 **Aplikasi online:** `https://<nama-app>.streamlit.app` *(ganti setelah deploy)*
+🔗 **Aplikasi online:** `https://ml-studio-tim-a.streamlit.app/` 
 
 ## Fitur
 
@@ -60,8 +60,8 @@ ml-studio/
 ## Menjalankan secara lokal (Python 3.13)
 
 ```bash
-git clone https://github.com/<username>/<repo>.git
-cd <repo>
+git clone https://github.com/fentiaulia10/ml-studio.git
+cd ml-studio
 py -3.13 -m venv .venv            # Mac: python3.13 -m venv .venv
 .venv\Scripts\activate            # Mac: source .venv/bin/activate
 pip install -r requirements.txt
